@@ -1,13 +1,11 @@
 name: jestur
 version: 0.1.0
-description: "A Discord DM companion and creative studio gremlin that makes images, music, and video"
+description: "Hermes Agent profile: jestur"
 author: SouthpawIN
 license: MIT
 hermes_requires: ">=0.12.0"
+env_requires: []
 distribution_owned:
   - SOUL.md
   - config.yaml
   - skills/
-env_requires:
-  - DISCORD_TOKEN_NONS
-  - DISCORD_BOT_TOKEN
