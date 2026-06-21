@@ -1,0 +1,72 @@
+model:
+  provider: nous
+  default: Darwin-28B-REASON
+
+toolsets:
+- hermes-cli
+
+agent:
+  max_turns: 90
+  tool_use_enforcement: auto
+  image_input_mode: auto
+
+display:
+  personality: studio
+  skin: default
+  language: en
+  tui_status_indicator: kaomoji
+  compact: true
+
+tts:
+  provider: edge
+  edge:
+    voice: en-US-JennyNeural
+  volume: 0.8
+
+stt:
+  enabled: true
+  provider: local
+  local:
+    model: base
+
+voice:
+  auto_tts: false
+  beep_enabled: false
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+  memory_char_limit: 2200
+  user_char_limit: 1375
+
+delegation:
+  orchestrator_enabled: true
+  max_concurrent_children: 3
+  max_spawn_depth: 1
+  inherit_mcp_toolsets: true
+
+context:
+  engine: compressor
+
+skills:
+  template_vars: true
+
+curator:
+  enabled: true
+
+discord:
+  require_mention: true
+  auto_thread: false
+  reactions: false
+  dm_only: true
+
+platform_toolsets:
+  cli:
+  - clarify
+  - kanban
+  - memory
+  - messaging
+  - skills
+  - todo
+  - tts
+  - web
